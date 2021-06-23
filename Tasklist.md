@@ -4,5 +4,9 @@
 * Saab AI-lt koha, kuhu ta kukkuva jupi liigutama peab
 * Liigutab kukkuva jupi soovitud kohta
 
+***
+
 # AI
+* Saab gameHandler-ilt mängu seisu
+* Kasutab neural networki, et leida optimaalseim asukoht hetkel langevale jupile
 
