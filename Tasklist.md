@@ -7,5 +7,5 @@
 
 # AI
 * Saab gameHandler-ilt mängu seisu
-* Kasutab neural networki, et leida optimaalseim asukoht hetkel langevale jupile
-
+* Kasutab neural networki, et leida optimaalne asukoht hetkel langevale jupile
+* Q-learning algoritm
