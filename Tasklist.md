@@ -7,5 +7,6 @@
 
 # AI
 * Saab gameHandler-ilt mängu seisu
-* Kasutab neural networki, et leida optimaalne asukoht hetkel langevale jupile
-* Q-learning algoritm
+* Leiab iga võimaliku seisu, mida hetkel langeva jupi _hard-drop_-ides on võimalik saavutada
+* Hindab igat võimalikku seisu skoorimuutuse, kõige kõrgema tulba kõrguse ja seisus olevate aukude arvu alusel
+* Valib seisu, millele andis hindeks kõige parema skoori ja saadab gameHandlerile langeva jupi x-koordinaadi ja pöörde
