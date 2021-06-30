@@ -1,1 +1,1 @@
-Welcome to the Tetris_AI wiki!
+Welcome to the wiki page of the Tetris_AI project!
