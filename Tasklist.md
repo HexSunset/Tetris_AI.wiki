@@ -7,6 +7,6 @@
 
 # AI
 * Saab gameHandler-ilt mängu seisu
-* Leiab iga võimaliku seisu, mida hetkel langeva jupi _hard-drop_-ides on võimalik saavutada
+* Leiab iga võimaliku seisu, mida hetkel langevat juppi _hard-drop_-ides on võimalik saavutada
 * Hindab igat võimalikku seisu skoorimuutuse, kõige kõrgema tulba kõrguse ja seisus olevate aukude arvu alusel
-* Valib seisu, millele andis hindeks kõige parema skoori ja saadab gameHandlerile langeva jupi x-koordinaadi ja pöörde
+* Saadab gameHandlerile kõige kõrgemalt hinnatud seisu saavutamiseks langeva jupi x-koordinaadi ja pöörde
