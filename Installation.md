@@ -1,5 +1,5 @@
 ## Step 1. 
-* Download the [zip](https://github.com/pebblS/Tetris_AI/archive/refs/heads/main.zip).
+* Go to the [releases page](https://github.com/pebblS/Tetris_AI/releases) and download the version you want.
 
 * Extract the contents.
 
