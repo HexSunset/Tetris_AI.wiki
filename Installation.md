@@ -8,4 +8,4 @@
 * Open Command Prompt on windows (Terminal on macOS) and type the command `python3 -m pip install -U pygame --user`
 
 ## Step 3.
-* Open the extracted folder in Command Prompt (Terminal on macOS). Run `python3 tetris.py` to let the AI play the game. Run `python3 tetris.py -noai` to play the game yourself.
+Refer to the README to see launch commands and options.
